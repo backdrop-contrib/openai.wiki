@@ -1,1 +1,3 @@
+Please, feel free to add any gotcha's that you run into. This list is mostly about letting you know about some know issues that might cause you trouble, some of which have work-arounds or can be avoided, if you know that they are there. Hopefully, we'll be able to address these as the module get's better.
+
 - Make sure that you do not have any white spaces before or after your key. These can cause some puzzling errors. Hoping to get a fix for this in the [key module](https://github.com/backdrop-contrib/key/issues/7). 
