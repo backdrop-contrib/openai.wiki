@@ -1,1 +1,1 @@
-Going to use this page to make a list of things to think about while experimenting with this module.
+- Make sure that you do not have any white spaces before or after your key. These can cause some puzzling errors. Hoping to get a fix for this in the [key module](https://github.com/backdrop-contrib/key/issues/7). 
