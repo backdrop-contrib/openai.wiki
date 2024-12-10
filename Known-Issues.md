@@ -7,3 +7,5 @@ Please, feel free to add any gotcha's that you run into. This list is to let peo
 - If you are not seeing a list of available modules on the configuration page, something is not working. 
 ![image](https://github.com/user-attachments/assets/09a725d8-7faa-4922-9ae9-b6cd1a2af7d4)
 
+- We recommend storing your API key in a file using the KEY module, required by OPENAI module. This will require that you put the key in a file and install it on your server manually. You may use the configuration option in the UI, but this could expose your key if you store your configuration files in git or they become otherwise exposed.
+
